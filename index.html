@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luvion Flow — Web Design Studio</title>
+  <meta name="description" content="Luvion Flow is a web design studio crafting beautiful, high-converting websites for brands that want to stand out. View our portfolio and get in touch." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo" id="nav-logo">Luvion Flow</a>
+      <div class="nav-links" id="nav-links">
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-btn" id="nav-cta">Get in touch</a>
+      </div>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="hero">
+    <div class="container">
+      <h1 class="hero-title">
+        <span class="hero-name">Luvion Flow</span>
+        <span class="hero-subtitle">Web design that<br/>drives results</span>
+      </h1>
+      <p class="hero-description">
+        We craft stunning, high-performance websites that help your brand
+        stand out and convert visitors into customers. From concept to
+        launch, every detail is intentional.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn btn-primary" id="hero-cta-primary">Start a project</a>
+        <a href="#portfolio" class="btn btn-secondary" id="hero-cta-secondary">View our work</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       PORTFOLIO — YOUR WEBSITE SHOWCASE
+       ==========================================================================
+       HOW TO ADD YOUR OWN WEBSITES:
+
+       1. Take a screenshot of the website you built (1200x900px works best)
+       2. Save the image in the "assets/" folder (e.g. assets/my-client-site.png)
+       3. Copy one of the portfolio-card blocks below and paste it inside the
+          <div class="portfolio-grid"> section
+       4. Update:
+          - href="..."          → link to the live website
+          - src="..."           → path to your screenshot image
+          - alt="..."           → description of the site
+          - portfolio-card-title → client or project name
+          - portfolio-card-desc  → short description (e.g. "E-commerce • Shopify")
+          - portfolio-card-tag   → what you built it with (e.g. "WordPress", "Custom")
+       5. Save and refresh!
+
+       TEMPLATE (copy this whole block):
+
+       <a href="https://live-site-url.com" target="_blank" rel="noopener" class="portfolio-card" id="portfolio-card-NEW">
+         <div class="portfolio-card-image">
+           <img src="assets/YOUR-SCREENSHOT.png" alt="Client Name — website" loading="lazy" />
+         </div>
+         <div class="portfolio-card-info">
+           <div>
+             <h3 class="portfolio-card-title">Client Name</h3>
+             <p class="portfolio-card-desc">Brief description of the project</p>
+           </div>
+           <span class="portfolio-card-tag">Platform</span>
+         </div>
+         <div class="portfolio-card-overlay">
+           <span class="portfolio-card-view">View live site →</span>
+         </div>
+       </a>
+
+       ========================================================================== -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-label">Portfolio</h2>
+        <p class="section-subtitle">Websites we've designed &amp; built for our clients</p>
+      </div>
+      <div class="portfolio-grid">
+
+        <!-- PORTFOLIO ITEM 1 — Replace with your own website -->
+        <a href="#" target="_blank" rel="noopener" class="portfolio-card" id="portfolio-card-1">
+          <div class="portfolio-card-image">
+            <img src="assets/project-1.webp" alt="Finflow — Finance app website" loading="lazy" />
+          </div>
+          <div class="portfolio-card-info">
+            <div>
+              <h3 class="portfolio-card-title">Finflow</h3>
+              <p class="portfolio-card-desc">Finance app landing page &amp; dashboard</p>
+            </div>
+            <span class="portfolio-card-tag">Custom Build</span>
+          </div>
+          <div class="portfolio-card-overlay">
+            <span class="portfolio-card-view">View live site →</span>
+          </div>
+        </a>
+
+        <!-- PORTFOLIO ITEM 2 — Replace with your own website -->
+        <a href="#" target="_blank" rel="noopener" class="portfolio-card" id="portfolio-card-2">
+          <div class="portfolio-card-image">
+            <img src="assets/project-2.webp" alt="Orchid — E-commerce website" loading="lazy" />
+          </div>
+          <div class="portfolio-card-info">
+            <div>
+              <h3 class="portfolio-card-title">Orchid</h3>
+              <p class="portfolio-card-desc">E-commerce platform &amp; product pages</p>
+            </div>
+            <span class="portfolio-card-tag">Shopify</span>
+          </div>
+          <div class="portfolio-card-overlay">
+            <span class="portfolio-card-view">View live site →</span>
+          </div>
+        </a>
+
+        <!-- PORTFOLIO ITEM 3 — Replace with your own website -->
+        <a href="#" target="_blank" rel="noopener" class="portfolio-card" id="portfolio-card-3">
+          <div class="portfolio-card-image">
+            <img src="assets/project-3.webp" alt="Pulse — Health & wellness website" loading="lazy" />
+          </div>
+          <div class="portfolio-card-info">
+            <div>
+              <h3 class="portfolio-card-title">Pulse</h3>
+              <p class="portfolio-card-desc">Health &amp; wellness brand site</p>
+            </div>
+            <span class="portfolio-card-tag">WordPress</span>
+          </div>
+          <div class="portfolio-card-overlay">
+            <span class="portfolio-card-view">View live site →</span>
+          </div>
+        </a>
+
+        <!-- PORTFOLIO ITEM 4 — Replace with your own website -->
+        <a href="#" target="_blank" rel="noopener" class="portfolio-card" id="portfolio-card-4">
+          <div class="portfolio-card-image">
+            <img src="assets/project-4.svg" alt="Nimbus — Cloud storage website" loading="lazy" />
+          </div>
+          <div class="portfolio-card-info">
+            <div>
+              <h3 class="portfolio-card-title">Nimbus</h3>
+              <p class="portfolio-card-desc">SaaS landing page &amp; web app</p>
+            </div>
+            <span class="portfolio-card-tag">Next.js</span>
+          </div>
+          <div class="portfolio-card-overlay">
+            <span class="portfolio-card-view">View live site →</span>
+          </div>
+        </a>
+
+        <!-- PORTFOLIO ITEM 5 — Replace with your own website -->
+        <a href="#" target="_blank" rel="noopener" class="portfolio-card portfolio-card-wide" id="portfolio-card-5">
+          <div class="portfolio-card-image">
+            <img src="assets/website-1.webp" alt="Lattice Studio — Design agency website" loading="lazy" />
+          </div>
+          <div class="portfolio-card-info">
+            <div>
+              <h3 class="portfolio-card-title">Lattice Studio</h3>
+              <p class="portfolio-card-desc">Design agency brand &amp; portfolio site</p>
+            </div>
+            <span class="portfolio-card-tag">Webflow</span>
+          </div>
+          <div class="portfolio-card-overlay">
+            <span class="portfolio-card-view">View live site →</span>
+          </div>
+        </a>
+
+        <!-- PORTFOLIO ITEM 6 — Replace with your own website -->
+        <a href="#" target="_blank" rel="noopener" class="portfolio-card portfolio-card-wide" id="portfolio-card-6">
+          <div class="portfolio-card-image">
+            <img src="assets/website-2.webp" alt="Helix Health — Health tech website" loading="lazy" />
+          </div>
+          <div class="portfolio-card-info">
+            <div>
+              <h3 class="portfolio-card-title">Helix Health</h3>
+              <p class="portfolio-card-desc">Health tech startup website</p>
+            </div>
+            <span class="portfolio-card-tag">Framer</span>
+          </div>
+          <div class="portfolio-card-overlay">
+            <span class="portfolio-card-view">View live site →</span>
+          </div>
+        </a>
+
+        <!-- 
+          ADD MORE PORTFOLIO ITEMS HERE!
+          Copy any portfolio-card block above, paste it here, and update the details.
+        -->
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-label">Testimonials</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card" id="testimonial-1">
+          <p class="testimonial-quote">
+            "Luvion Flow transformed our brand's digital presence. The attention to detail and creative direction exceeded all expectations."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SM</div>
+            <div>
+              <p class="testimonial-name">Sarah Mitchell</p>
+              <p class="testimonial-role">CEO, Lattice Studio</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" id="testimonial-2">
+          <p class="testimonial-quote">
+            "Working with Luvion Flow was seamless from start to finish. Our new site converts 3x better and looks incredible."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">JR</div>
+            <div>
+              <p class="testimonial-name">James Rivera</p>
+              <p class="testimonial-role">Founder, Helix Health</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" id="testimonial-3">
+          <p class="testimonial-quote">
+            "The design system Luvion Flow created for us has saved our team hundreds of hours. Truly world-class work."
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div>
+              <p class="testimonial-name">Anika Kapoor</p>
+              <p class="testimonial-role">Head of Product, Nimbus</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-label">Services</h2>
+      </div>
+      <div class="services-list">
+        <a href="#contact" class="service-item" id="service-1">
+          <span class="service-name">Website design</span>
+          <span class="service-arrow">&rarr;</span>
+        </a>
+        <a href="#contact" class="service-item" id="service-2">
+          <span class="service-name">Website development</span>
+          <span class="service-arrow">&rarr;</span>
+        </a>
+        <a href="#contact" class="service-item" id="service-3">
+          <span class="service-name">E-commerce stores</span>
+          <span class="service-arrow">&rarr;</span>
+        </a>
+        <a href="#contact" class="service-item" id="service-4">
+          <span class="service-name">Landing pages</span>
+          <span class="service-arrow">&rarr;</span>
+        </a>
+        <a href="#contact" class="service-item" id="service-5">
+          <span class="service-name">Website redesign</span>
+          <span class="service-arrow">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="section" id="process">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-label">Process</h2>
+      </div>
+      <div class="process-grid">
+        <div class="process-step" id="process-step-1">
+          <span class="process-number">01</span>
+          <h3 class="process-step-title">Discovery</h3>
+          <p class="process-step-desc">
+            We start with a deep dive into your brand, goals, and audience to build a clear strategic foundation.
+          </p>
+        </div>
+        <div class="process-step" id="process-step-2">
+          <span class="process-number">02</span>
+          <h3 class="process-step-title">Design</h3>
+          <p class="process-step-desc">
+            We create high-fidelity designs that bring your vision to life — balancing beauty with usability.
+          </p>
+        </div>
+        <div class="process-step" id="process-step-3">
+          <span class="process-number">03</span>
+          <h3 class="process-step-title">Development</h3>
+          <p class="process-step-desc">
+            Pixel-perfect build with smooth animations, responsive layouts, and blazing fast load times.
+          </p>
+        </div>
+        <div class="process-step" id="process-step-4">
+          <span class="process-number">04</span>
+          <h3 class="process-step-title">Launch &amp; Support</h3>
+          <p class="process-step-desc">
+            We go live with confidence and provide ongoing support to keep everything running smoothly.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BOOK A CALL ===== -->
+  <section class="section" id="book-a-call">
+    <div class="container">
+      <div class="cta-card" id="cta-book-call">
+        <h2 class="cta-title">Ready to elevate your online presence?</h2>
+        <p class="cta-desc">Let's chat about how Luvion Flow can bring your vision to life.</p>
+        <a href="mailto:luvionflow@gmail.com" class="btn btn-primary" id="btn-book-call">
+          Email us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-label">Start a project</h2>
+      </div>
+      <form class="contact-form" id="contact-form" action="#" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="contact-name" class="form-label">Name</label>
+            <input type="text" id="contact-name" name="name" class="form-input" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="contact-email" class="form-label">Email</label>
+            <input type="email" id="contact-email" name="email" class="form-input" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="contact-service" class="form-label">Service</label>
+          <select id="contact-service" name="service" class="form-input form-select">
+            <option value="" disabled selected>Select a service</option>
+            <option value="website-design">Website design</option>
+            <option value="website-development">Website development</option>
+            <option value="ecommerce">E-commerce store</option>
+            <option value="landing-page">Landing page</option>
+            <option value="redesign">Website redesign</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="contact-budget" class="form-label">Budget range</label>
+          <select id="contact-budget" name="budget" class="form-input form-select">
+            <option value="" disabled selected>Select a budget range</option>
+            <option value="100-300">$100 – $300</option>
+            <option value="300-500">$300 – $500</option>
+            <option value="500-1000">$500 – $1,000</option>
+            <option value="1000+">$1,000+</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="contact-message" class="form-label">Message</label>
+          <textarea id="contact-message" name="message" class="form-input form-textarea" placeholder="Tell us about your project..." rows="5"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full" id="contact-submit">Send message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-label">FAQ</h2>
+      </div>
+      <div class="faq-list" id="faq-list">
+        <div class="faq-item" id="faq-item-1">
+          <button class="faq-question" aria-expanded="false">
+            <span>What is your typical turnaround time?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>It depends on the scale of the website. A simple landing page can be done in just a few days, while a larger multi-page site may take a few weeks. We'll give you a clear timeline before we start.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-item-2">
+          <button class="faq-question" aria-expanded="false">
+            <span>How much do you charge?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Pricing depends on the project scope and complexity. Send us an email at luvionflow@gmail.com and we'll put together a quote for you.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-item-3">
+          <button class="faq-question" aria-expanded="false">
+            <span>Who is behind Luvion Flow?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>We're a small business run by two friends who share a passion for great web design. You'll always be working directly with us — no middlemen, no outsourcing, just honest and personal service.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-item-4">
+          <button class="faq-question" aria-expanded="false">
+            <span>How do you build your websites?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Every website we deliver is completely self-coded from scratch using HTML, CSS, and JavaScript. No templates, no page builders — just clean, hand-written code tailored to your exact needs.</p>
+          </div>
+        </div>
+        <div class="faq-item" id="faq-item-5">
+          <button class="faq-question" aria-expanded="false">
+            <span>Do you offer ongoing support after launch?</span>
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, we offer an upkeep and update fee of $30 a month for ongoing updates, bug fixes, and design improvements after your project launches.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-cta">
+        <h2 class="footer-title">Get design insights<br/>& portfolio updates straight<br/>to your inbox.</h2>
+        <form class="footer-form" id="footer-form">
+          <input type="email" class="footer-input" id="footer-email" placeholder="Your email" required />
+          <button type="submit" class="btn btn-dark" id="footer-submit">Subscribe</button>
+        </form>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; 2026 Luvion Flow. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="https://twitter.com" target="_blank" rel="noopener" class="footer-link">Twitter</a>
+          <a href="https://dribbble.com" target="_blank" rel="noopener" class="footer-link">Dribbble</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener" class="footer-link">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
